@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>С 8 марта · Полиночка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section class="screen screen-1 active" id="screen1">
+        <div class="floating-8">
+            <span class="digit-8">С 8 </span>
+            <div class="march-text">марта</div>
+            <div class="polina-text">полиночка❤️</div>
+        </div>
+        <button class="continue-btn" id="continueBtn">Продолжить</button>
+    </section>
+
+    <section class="screen screen-2" id="screen2">
+        <h2 class="puzzle-title">собери наше фото</h2>
+        <div class="puzzle-container" id="puzzleContainer"></div>
+        <div class="puzzle-complete hidden" id="puzzleComplete">
+            <span class="check-mark">✓</span>
+            <span>готово!</span>
+        </div>
+    </section>
+
+    <section class="screen screen-3" id="screen3">
+        <div class="carousel-3d" id="carousel">
+            <div class="carousel-stage" id="carouselStage"></div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+        <div class="heart-message hidden" id="heartMessage">
+            <div class="heart-shape">❤️</div>
+            <div class="message-text" id="messageText"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
